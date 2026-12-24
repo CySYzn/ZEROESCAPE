@@ -1,0 +1,1 @@
+{"session_id":"13e61d3030b5","scope":"authorized_lab","source_ips":["10.77.77.101"],"destination_ips":["10.77.77.20"],"destination_ports":[2222],"usernames":["root"],"urls":["http://example.invalid/test.txt"],"ssh_clients":["SSH-2.0-OpenSSH_10.3p1 Debian-4"],"hassh":["eeca2460550b9ded084ecf2f70a75356"],"download_result":"failed"}

@@ -1,0 +1,3 @@
+# Set a disposable lab-only credential using your installed Cowrie version's userdb format.
+# Never reuse an OS or service password.
+# root:x:REPLACE_WITH_DISPOSABLE_LAB_PASSWORD
